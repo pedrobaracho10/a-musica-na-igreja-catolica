@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="pt-br" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Música na Igreja Católica</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script>
+
+
+    <style>
+        body {
+            background-color: rgb(236, 235, 219);
+            background-image: url(img/flor\ de\ lis.png);
+            background-repeat: repeat;
+            background-size: 150px;
+            margin-bottom: 100px;
+            margin-top: 50px;
+        }
+        
+        .tudo {
+            background: linear-gradient(to right, rgb(246, 246, 246), rgb(222, 222, 222));
+            padding: 50px;
+            border-radius: 15px;
+            box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;
+            width: 87%;
+            border: 3px solid rgba(200, 170, 0, 0.604);
+        }
+
+        @font-face {
+            font-family: "Androgy";
+            src: url('font/Androgy\ Demo.ttf') format('truetype');
+        }
+
+        #sub {
+            color: gray;
+        }
+
+        header {
+            text-align: center;
+            margin: 15px 0px 40px 0px;
+        }
+
+        header h1 {
+            font-family: "Androgy";
+            font-size: 55px;
+        }
+
+        nav {
+            display: flex;
+            gap: 60px;
+            justify-content: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: rgb(150, 140, 83);
+            transition: transform 0.25s ease;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+            color: rgb(96, 89, 53);
+            transform: scale(1.20);
+        }
+
+        .primeiro {
+            background-color: white;
+            padding: 12px;
+            margin-top: 20px;
+            border-radius: 9px;
+            box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+            border-top: 3px rgb(142, 123, 74) solid;
+        }
+
+        .segundo {
+            background: linear-gradient(to right,  rgba(255, 209, 70, 0.719),  rgba(204, 160, 30, 0.736));
+            padding: 12px;
+            margin-top: 20px;
+            border-radius: 9px;
+            box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+        }
+
+        .titu {
+            color: rgb(130, 39, 65);
+            font-weight: normal;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        .sep {
+            text-align: center;
+            background: linear-gradient(to right, rgb(142, 123, 74), rgb(86, 74, 43)) ;
+            color: rgb(255, 254, 240);
+            margin: 65px 0px 15px 0px;
+            padding: 3px;
+            border-radius: 2px;
+            box-shadow: rgba(0, 0, 0, 0.45) 0px 25px 20px -20px;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .titu2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .lateral {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        section a {
+            color: rgb(68, 53, 10);
+            display: inline-block;
+            transition: transform 0.2s ease, color 0.2s ease, opacity 0.2s ease;
+            opacity: 0.8;
+        }
+
+        section a:hover {
+            transform: translateY(-2px);
+            opacity: 1;
+        }
+
+        footer {
+            text-align: center;
+            margin: 100px 0px 20px 0px;
+            color: gray;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container tudo">
+        <header>
+            <div class="container">
+                <h1>A Musica na Igreja Catolica</h1>
+                <p id="sub">Quando a música deixa de ser apresentação e se torna oração.</p>
+                <nav>
+                    <a href="#primeiro">A Música e a Liturgia</a>
+                    <a href="#segundo">A Música e a Assembleia</a>
+                    <a href="#terceiro">A Escolha das Músicas na Liturgia</a>
+                    <a href="#quarto">A Música como Serviço a Deus</a>
+                </nav>
+            </div>
+        </header>
+        <div class="sep" id="primeiro">
+            <h1>A MÚSICA E A LITURGIA</h1>
+        </div>
+        <main class="row">
+            <div class="col-9">
+                <div class="row">
+                    <section class="col-12 primeiro">
+                        <h1 class="titu">1. A Verdade sobre a Música na Liturgia</h1>
+                        <p>A música ocupa um lugar de grande importância na Igreja Católica. Entretanto, sua finalidade
+                            vai muito além de tornar as celebrações mais bonitas ou emocionantes. Na liturgia, ela não
+                            deve ser compreendida como uma apresentação artística ou uma forma de entretenimento, mas
+                            como parte da própria celebração, estando a serviço da oração e do louvor a Deus.</p>
+                        <p>Por meio do canto e dos instrumentos, a comunidade pode expressar sua fé, elevar suas
+                            súplicas e unir suas vozes em uma só oração. A música favorece a participação dos fiéis e
+                            contribui para que os momentos celebrativos sejam vividos com maior profundidade. Dessa
+                            forma, não se trata apenas de ouvir uma melodia, mas de compreender aquilo que se canta e
+                            participar verdadeiramente da oração da Igreja.</p>
+                        <p>É importante compreender, portanto, que o músico que serve à liturgia não deve buscar
+                            protagonismo ou reconhecimento pessoal. Seu trabalho não é o de oferecer um espetáculo aos
+                            presentes, mas contribuir para que toda a assembleia volte seu coração a Deus. Afinal, a
+                            música litúrgica tem uma finalidade muito maior do que a satisfação artística: a glória de
+                            Deus e a santificação dos fiéis.</p>
+                    </section>
+                    <section class="col-12 primeiro">
+                        <h2 class="titu">1.1. Música não é entretenimento</h2>
+                        <p>A música na Igreja Católica não deve ser confundida com uma apresentação artística ou uma
+                            forma de entretenimento. Diferentemente de um espetáculo, a música litúrgica não tem como
+                            finalidade impressionar o público ou destacar aqueles que a executam. Seu verdadeiro
+                            propósito é servir à celebração, contribuindo para a oração e para a participação dos fiéis.
+                        </p>
+                        <p>Isso não significa que a música deva deixar de ser bela ou elaborada, mas que sua beleza
+                            precisa estar a serviço de algo maior: a glorificação de Deus. Afinal, durante a liturgia, o
+                            centro das atenções não deve ser o músico, o cantor ou a própria música, mas Deus.</p>
+                    </section>
+                    <section class="col-12 primeiro">
+                        <h2 class="titu">1.2. A música também é oração</h2>
+                        <p>Cantar durante uma celebração é muito mais do que acompanhar uma melodia. O canto permite que
+                            os fiéis expressem sua fé, suas súplicas, seu agradecimento e seu louvor a Deus. Quando
+                            cantamos, participamos de uma oração coletiva, unindo nossas vozes às de toda a comunidade.
+                        </p>
+                        <p>Por isso, é importante compreender aquilo que cantamos e reconhecer o significado de cada
+                            palavra. A música pode nos ajudar a elevar o pensamento e o coração a Deus, tornando a
+                            oração mais profunda e favorecendo uma participação consciente na liturgia.</p>
+                    </section>
+                </div>
+            </div>
+            <div class="col-3 lateral">
+                <div class="row">
+                    <section class="col-12 segundo">
+                        <h3 class="titu2">Observação</h3>
+                        <p>Não estamos dizendo que a música precisa ser simples, pouco elaborada ou desprovida de
+                            beleza.</p>
+                        <p>Pelo contrário! A Igreja valoriza profundamente a beleza da música sacra. O que estamos
+                            defendendo é que essa beleza esteja direcionada à finalidade da liturgia.</p>
+                    </section>
+                    <section class="col-12 segundo">
+                        <h3 class="titu2">Aprofunde-se</h3>
+                        <a
+                            href="https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_po.html">Documento
+                            do Concílio Vaticano II</a>
+                        <p>Este é o Constituição Conciliar Sacrosanctum Concilium. A principal fonte para as informações
+                            do tópico 1.</p>
+                    </section>
+                </div>
+            </div>
+            <div class="sep" id="segundo">
+                <h1>A MÚSICA E A ASSEMBLEIA</h1>
+            </div>
+            <div class="col-9">
+                <div class="row">
+                    <section class="col-12 primeiro">
+                        <h1 class="titu">2. A participação dos fiéis na música litúrgica</h1>
+                        <p>A música litúrgica não deve ser tratada como uma apresentação destinada a uma plateia. A
+                            celebração eucarística é uma ação comunitária, na qual todos os fiéis são chamados a
+                            participar ativamente. Nesse contexto, o canto possui um papel fundamental, pois permite que
+                            a assembleia manifeste sua fé e se una à oração da Igreja.</p>
+                        <p>A participação musical não se limita aos cantores e instrumentistas. Cada fiel, ao acompanhar
+                            os cantos, responder às aclamações e participar das orações, contribui para a unidade da
+                            celebração. Assim, a música deixa de ser algo apenas observado e passa a ser uma expressão
+                            da fé vivida em comunidade.</p>
+                    </section>
+                    <section class="col-12 primeiro">
+                        <h2 class="titu">2.1. O canto como expressão comunitária</h2>
+                        <p>Quando uma comunidade canta, diferentes vozes se unem em uma única expressão de fé. Essa
+                            união representa a dimensão comunitária da Igreja, na qual os fiéis, mesmo com suas
+                            particularidades, participam juntos da mesma celebração.</p>
+                        <p>Por isso, o canto não deve ser compreendido apenas como uma atividade musical, mas também
+                            como uma forma de comunhão. Mais importante do que a qualidade individual de cada voz é a
+                            disposição de participar da oração coletiva, contribuindo para que a comunidade celebre
+                            unida.</p>
+                    </section>
+                    <section class="col-12 primeiro">
+                        <h2 class="titu">2.2. O silêncio também é participação</h2>
+                        <p>Embora o canto tenha grande importância na liturgia, é necessário compreender que participar
+                            de uma celebração não significa cantar durante todo o tempo. O silêncio também possui seu
+                            valor, permitindo aos fiéis momentos de reflexão, recolhimento e oração pessoal.</p>
+                        <p>Durante a celebração, existem momentos próprios para o canto, as respostas, a escuta e o
+                            silêncio. Cada um deles contribui de maneira particular para a vivência litúrgica. Saber
+                            respeitar esses momentos é compreender que a participação na liturgia vai muito além da
+                            expressão musical: exige também atenção, disposição e interioridade.</p>
+                    </section>
+                </div>
+            </div>
+            <div class="col-3 lateral">
+                <div class="row">
+                    <section class="col-12 segundo">
+                        <h3 class="titu2">Observação</h3>
+                        <p>A participação ativa dos fiéis não significa que todos devam cantar durante toda a
+                            celebração.</p>
+                        <p>Existem momentos destinados à escuta, ao silêncio e à oração pessoal. Respeitar cada um deles
+                            também é uma forma de participar da liturgia.</p>
+                        <p>O importante é que toda a assembleia esteja verdadeiramente envolvida na celebração.</p>
+                    </section>
+                    <section class="col-12 segundo">
+                        <h3 class="titu2">Aprofunde-se</h3>
+                        <p><b>Constituição Conciliar Sacrosanctum Concilium — Número 30</b></p>
+                        <p>O documento aborda a participação dos fiéis por meio das aclamações, respostas, salmodia,
+                            canto, gestos e atitudes corporais. Também destaca a importância de observar o silêncio
+                            sagrado nos momentos oportunos.</p>
+                        <a
+                            href="https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_po.html">Sacrosanctum
+                            Concilium</a>
+                    </section>
+                </div>
+            </div>
+            <div class="sep" id="terceiro">
+                <h1>A ESCOLHA DAS MÚSICAS NA LITURGIA</h1>
+            </div>
+            <div class="col-9">
+                <div class="row">
+                    <section class="col-12 primeiro">
+                        <h1 class="titu">3. A importância da escolha dos cantos</h1>
+                        <p>A escolha das músicas utilizadas durante uma celebração litúrgica exige atenção e
+                            responsabilidade. Não basta que uma canção mencione Deus ou apresente uma mensagem
+                            religiosa: é necessário que ela esteja de acordo com a finalidade da celebração e com o
+                            momento em que será executada.</p>
+                        <p>Cada canto possui uma função dentro da liturgia, seja acompanhar um rito, expressar uma
+                            oração ou conduzir a assembleia à participação comunitária. Por isso, a escolha adequada das
+                            músicas contribui para a unidade da celebração e ajuda os fiéis a compreenderem e
+                            vivenciarem melhor cada momento da liturgia.</p>
+                    </section>
+                    <section class="col-12 primeiro">
+                        <h2 class="titu">3.1. Cada canto tem seu momento</h2>
+                        <p>A celebração litúrgica é composta por diferentes momentos, cada um com seu significado e sua
+                            finalidade. Consequentemente, os cantos devem respeitar essa organização, acompanhando o
+                            desenvolvimento da celebração e contribuindo para o sentido de cada rito.</p>
+                        <p>O canto de entrada, por exemplo, favorece a união da assembleia e introduz os fiéis no
+                            mistério celebrado. Já o canto de comunhão acompanha um momento de profunda importância na
+                            celebração eucarística. Dessa forma, utilizar músicas adequadas a cada ocasião demonstra
+                            respeito à liturgia e contribui para uma participação mais consciente dos fiéis.</p>
+                    </section>
+                    <section class="col-12 primeiro">
+                        <h2 class="titu">3.2. A letra também importa</h2>
+                        <p>Além da melodia, é fundamental prestar atenção ao conteúdo das letras. Uma música utilizada
+                            na liturgia deve apresentar uma mensagem coerente com a fé católica e com o momento
+                            celebrativo, evitando textos que desviem a atenção dos fiéis ou não correspondam ao
+                            significado do rito.</p>
+                        <p>A letra não deve ser escolhida apenas por ser bonita, emocionante ou popular entre a
+                            comunidade. Seu conteúdo precisa contribuir para a oração e estar em harmonia com aquilo que
+                            a Igreja celebra. Afinal, a música litúrgica também transmite ensinamentos e expressa a fé
+                            da comunidade.</p>
+                    </section>
+                </div>
+            </div>
+            <div class="col-3 lateral">
+                <div class="row">
+                    <section class="col-12 segundo">
+                        <h3 class="titu2">Observação - A música religiosa e a música litúrgica</h3>
+                        <p>É importante compreender que nem toda música religiosa é necessariamente adequada à liturgia.
+                        </p>
+                        <p>Existem canções que expressam a fé e podem ser utilizadas em momentos de oração, encontros e
+                            devoções, mas que não necessariamente correspondem à finalidade de um determinado rito
+                            litúrgico.</p>
+                        <p>A escolha deve considerar não apenas a mensagem religiosa, mas também as orientações da
+                            Igreja e o significado de cada momento da celebração.</p>
+                    </section>
+                    <section class="col-12 segundo">
+                        <h3 class="titu2">Aprofunde-se</h3>
+                        <p><b>Instrução Geral do Missal Romano — Números 40, 41, 47 e 48.</b></p>
+                        <p>O documento apresenta orientações sobre a importância do canto na celebração, a valorização
+                            da participação dos fiéis e a adequação das músicas ao caráter da ação litúrgica e do tempo
+                            celebrado.</p>
+                    </section>
+                </div>
+            </div>
+            <div class="sep" id="quarto">
+                <h1>A MÚSICA COMO SERVIÇO A DEUS</h1>
+            </div>
+            <div class="col-9">
+                <div class="row">
+                    <section class="col-12 primeiro">
+                        <h1 class="titu">4. O músico a serviço da liturgia</h1>
+                        <p>Participar da música litúrgica é assumir uma responsabilidade que vai além da execução de
+                            instrumentos ou da interpretação de canções. O músico que atua na Igreja exerce um serviço
+                            em favor da comunidade, contribuindo para que a celebração seja vivida com fé, respeito e
+                            devoção.</p>
+                        <p>Nesse sentido, seus conhecimentos musicais devem estar acompanhados de humildade, dedicação e
+                            consciência da importância de sua função. Mais do que demonstrar habilidades ou buscar
+                            reconhecimento, o músico deve compreender que seus dons podem ser colocados a serviço de
+                            Deus e da comunidade cristã.</p>
+                    </section>
+                    <section class="col-12 primeiro">
+                        <h2 class="titu">4.1. Humildade e dedicação no serviço musical</h2>
+                        <p>O serviço musical na Igreja exige não apenas preparação técnica, mas também disposição
+                            interior. O músico deve compreender que sua atuação não é uma oportunidade de autopromoção,
+                            mas uma forma de contribuir para a oração comunitária.</p>
+                        <p>A humildade permite reconhecer que o verdadeiro centro da celebração não está naquele que
+                            canta ou toca, mas em Deus. Por isso, ensaiar, preparar os cantos e executar cada música com
+                            responsabilidade são atitudes que demonstram respeito à liturgia e dedicação ao serviço
+                            assumido.</p>
+                    </section>
+                    <section class="col-12 primeiro">
+                        <h2 class="titu">4.2. Colocar os próprios dons a serviço de Deus</h2>
+                        <p>Cada pessoa possui talentos e habilidades que podem ser utilizados em benefício da
+                            comunidade. Na Igreja, a música representa uma dessas possibilidades, permitindo que
+                            cantores e instrumentistas contribuam para a vida espiritual dos fiéis.</p>
+                        <p>Colocar os próprios dons a serviço de Deus significa reconhecer que as habilidades musicais
+                            não devem ser utilizadas exclusivamente para satisfação pessoal, mas também como
+                            instrumentos de evangelização, comunhão e louvor. Dessa forma, a música deixa de ser apenas
+                            uma atividade artística e se torna uma expressão concreta de dedicação à fé.</p>
+                    </section>
+                </div>
+            </div>
+            <div class="col-3 lateral">
+                <div class="row">
+                    <section class="col-12 segundo">
+                        <h3 class="titu2">Observação — Servir, não aparecer</h3>
+                        <p>O serviço musical exige uma consciência constante de sua verdadeira finalidade.</p>
+                        <p>A qualidade técnica, os ensaios e a dedicação são importantes, mas não devem alimentar a
+                            vaidade ou o desejo de reconhecimento pessoal.</p>
+                        <p>Na liturgia, o músico não ocupa o lugar de protagonista: sua missão é contribuir para que a
+                            comunidade possa celebrar e voltar seu coração a Deus.</p>
+                    </section>
+                    <section class="col-12 segundo">
+                        <h3 class="titu2">Aprofunde-se</h3>
+                        <p><b>Sacrosanctum Concilium — Número 29.</b></p>
+                        <p>O documento destaca a importância daqueles que desempenham funções litúrgicas, incluindo os
+                            membros do coral, e ressalta que devem exercer seu serviço com piedade sincera e de maneira
+                            adequada à dignidade da liturgia.</p>
+                        <p><b>Leia: </b><a
+                                href="https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_po.html">Sacrosanctum
+                                Concilium</a></p>
+                    </section>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <p>A serviço da fé, da oração e da glória de Deus.</p>
+            <p style="text-align: left;"><b>Pedro Henrique Baracho Ferreira</b><br>20261174010010 <br>Instituto Federal
+                do Rio Grande do Norte</p>
+        </footer>
+    </div>
+</body>
+
+</html>
